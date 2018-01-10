@@ -1,1 +1,1 @@
-Welcome to the LofovaChyse wiki!
+Vítejte v Lofově Chýši!
